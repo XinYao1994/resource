@@ -1,0 +1,127 @@
+                                                         LIST OF CARDS                                                                                                                                      LIST OF CHAINS
+                      Age I                                                    Age II                                                         Age III                                 Age I                                Age II          Age III
+  LUMBER YARD                       STONE PIT                    SAWMILL                   QUARRY                              PANTHEON                        GARDENS                  WELL                                 STATUE
+
+
+
+
+         3+ 4+                           3+ 5+                       3+ 4+                     3+ 4+                                 3+ 6+                         3+ 4+                   4+ 7+                                3+ 7+
+    CLAY POOL                       ORE VEIN                    BRICKYARD                  FOUNDRY                             TOWN HALL                       PALACE
+                                                                                                                                                                                        BATHS                              AQUEDUCT
+
+
+
+
+         3+ 5+                           3+ 4+                       3+ 4+                     3+ 4+                                 3+ 6+                         3+ 7+                   3+ 7+                                3+ 7+
+    TREE FARM                      EXCAVATION                                                                                                   SENATE
+                                                               GLASSWORKS                   PRESS                                                                                       ALTAR                                               PANTHEON
+
+
+
+
+                6+                             4+                                                                                                    3+ 5+
+                                                                     3+ 5+                     3+ 5+                                                                                       3+ 5+                                                 3+ 6+
+     CLAY PIT                      TIMBER YARD
+                                                                                LOOM                                          LIGHTHOUSE                        HAVEN
+                                                                                                                                                                                       THEATER                                               GARDENS
+
+
+
+                3+                             3+
+                                                                                  3+ 5+                                              3+ 6+                         3+ 4+
+   FOREST CAVE                        MINE
+                                                                                                                                                                                           3+ 6+                                                 3+ 4+
+                                                                                                                          CHAMBER OF COMMERCE                   LUDUS
+                                                                  STATUE                   AQUEDUCT                                                                                  MARKETPLACE                          CARAVANSERY      LIGHTHOUSE
+
+
+
+                5+                             6+
+                                                                                                                                     4+ 6+                         5+ 7+
+                                                                     3+ 7+                     3+ 7+                                                                                       3+ 6+                             3+ 5+ 6+            3+ 6+
+                                                                                                                                                 ARENA
+  GLASSWORKS                          PRESS                      TEMPLE                   COURTHOUSE
+                                                                                                                                                                               EAST TRADING POST                            FORUM             HAVEN
+
+
+
+
+         3+ 6+                           3+ 6+                                                                                                       3+ 5+
+                                                                     3+ 6+                     3+ 5+                                                                                      3+ 7+                              3+ 6+ 7+            3+ 4+
+                        LOOM                                                                                                   CASTRUM                      FORTIFICATIONS
+                                                               CARAVANSERY                  FORUM                                                                              WEST TRADING POST                            STABLES           ARENA
+
+
+
+                           3+ 6+                                                                                                     4+ 7+                         3+ 7+
+                                                                   3+ 5+ 6+                 3+ 6+ 7+                                                                                       3+ 7+                                3+ 5+            3+ 5+
+                                                                                                                                CIRCUS                         ARSENAL
+      WELL                            BATHS
+                                                                VINEYARD                    BAZAR                                                                                    APOTHECARY                           DISPENSARY          LODGE
+
+
+
+                                                                                                                                     4+ 6+                         3+ 5+
+         4+ 7+                           3+ 7+                       3+ 6+                     4+ 7+                                          SIEGE WORKSHOP
+                                                                                                                                                                                           3+ 5+                                3+ 4+            3+ 6+
+      ALTAR                          THEATER
+                                                                                                                                                                                                                         ARCHERY RANGE    SIEGE WORKSHOP
+                                                                 STABLES                ARCHERY RANGE
+
+
+                                                                                                                                                      3+ 5+
+         3+ 5+                           3+ 6+
+                                                                                                                                                                                                                                3+ 6+            3+ 5+
+                                                                       3+ 5+                   3+ 6+                             LODGE                         ACADEMY
+     TAVERN                        MARKETPLACE                    WALLS                TRAINING GROUND                                                                               WORKSHOP                             LABORATORY       OBSERVATORY
+
+
+
+                                                                                                                                     3+ 6+                         3+ 7+
+      4+ 5+ 7+                           3+ 6+                         3+ 7+                4+ 6+ 7+                          OBSERVATORY                       STUDY                      3+ 7+                                3+ 5+            3+ 7+
+WEST TRADING POST              EAST TRADING POST
+                                                                                                                                                                                                                          COURTHOUSE          SENATE
+                                                                DISPENSARY                LABORATORY
+
+                                                                                                                                     3+ 7+                         3+ 5+
+         3+ 7+                           3+ 7+                                                                                                 UNIVERSITY                                                                       3+ 5+            3+ 5+
+                                                                       3+ 4+                   3+ 5+
+    STOCKADE                        BARRACKS                                                                                                                                         SCRIPTORIUM                            LIBRARY         UNIVERSITY
+                                                                 LIBRARY                   SCHOOL
+
+                                                                                                                                                     3+ 4+
+
+         3+ 7+                           3+ 5+                                                                               WORKERS GUILD               CRAFTSMENS GUILD                  3+ 4+                                3+ 6+            3+ 4+
+                                                                       3+ 6+                   3+ 7+
+                     GUARD TOWER                                                                                                                                                                                                             ACADEMY
+
+
+
+                                                                                                                                         3+                             3+
+                           3+ 4+                                                                                           MAGISTRATES GUILD                TRADERS GUILD                                                                        3+ 7+
+
+                                                                                                                                                                                                                            SCHOOL            STUDY
+   APOTHECARY                      WORKSHOP
+
+                                                                                                                                         3+                             3+                        Chain
+                                                                                                        BUILDERS GUILD        SPIES GUILD                PHILOSOPHERS GUILD
+                                                                                                                                                                                                 symbol
+                                                                                                                                                                                                                                3+ 7+            3+ 5+
+         3+ 5+                           3+ 7+
+                     SCRIPTORIUM                                                                                                                                              WELL                                          WALLS         FORTIFICATIONS
+
+
+                                                                                                                   3+                    3+                             3+
+                                                                                                       DECORATORS GUILD     SCIENTISTS GUILD             SHIPOWNERS GUILD
+                           3+ 4+                                                                                                                                                4+ 7+                                           3+ 7+            3+ 7+
+                                                                                                                                                                                                            Link to
+                                                                                                                                                                                                          the chained
+                                                                                                                                                                                                                        TRAINING GROUND       CIRCUS
+                                      WELL          Name of the card                                               3+                    3+                             3+                                    card
+       Effect of
+       the card                                     Minimum
+                                                                                                                                                                                                                             4+ 6+ 7+            4+ 6+
+
+                                                    players required
+                                         4+ 7+
+

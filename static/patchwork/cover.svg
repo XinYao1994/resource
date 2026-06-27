@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" role="img" aria-label="Patchwork cover">
+  <rect width="400" height="560" fill="#f7efe2"/>
+  <g opacity="0.9">
+    <rect x="40" y="40" width="92" height="92" fill="#7f9f80"/>
+    <rect x="132" y="40" width="92" height="92" fill="#d9a441"/>
+    <rect x="224" y="40" width="92" height="92" fill="#8f6f9f"/>
+    <rect x="316" y="40" width="44" height="92" fill="#c9695d"/>
+    <rect x="40" y="132" width="92" height="92" fill="#d8c17e"/>
+    <rect x="132" y="132" width="92" height="92" fill="#5f8fa8"/>
+    <rect x="224" y="132" width="92" height="92" fill="#b46b80"/>
+    <rect x="316" y="132" width="44" height="92" fill="#9bb46b"/>
+  </g>
+  <g fill="none" stroke="#5b4636" stroke-width="3" opacity="0.65">
+    <path d="M40 40h320v184H40z"/>
+    <path d="M132 40v184M224 40v184M316 40v184M40 132h320"/>
+    <path d="M68 288c52-24 104-24 156 0s104 24 156 0"/>
+    <path d="M68 324c52-24 104-24 156 0s104 24 156 0"/>
+  </g>
+  <text x="200" y="390" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#493829">Patchwork</text>
+  <text x="200" y="434" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6f5a47">local offline cover</text>
+  <circle cx="82" cy="484" r="26" fill="#d9a441" stroke="#5b4636" stroke-width="4"/>
+  <circle cx="318" cy="484" r="26" fill="#c9695d" stroke="#5b4636" stroke-width="4"/>
+</svg>
